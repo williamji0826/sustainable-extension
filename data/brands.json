@@ -1,0 +1,84 @@
+{
+  "zara": {
+    "displayName": "Zara",
+    "sources": {
+      "goodOnYou": { "score": 2, "outOf": 5, "url": "https://goodonyou.eco/brand/zara/" },
+      "fashionTransparency": { "score": 49, "outOf": 100, "url": "https://www.fashionrevolution.org" }
+    },
+    "breakdown": {
+      "planet": "C",
+      "people": "C+",
+      "animals": "C"
+    },
+    "categories": ["fast-fashion", "women", "men"],
+    "alternatives": ["patagonia", "everlane", "reformation"]
+  },
+  "hm": {
+    "displayName": "H&M",
+    "sources": {
+      "goodOnYou": { "score": 2, "outOf": 5, "url": "https://goodonyou.eco/brand/hm/" },
+      "fashionTransparency": { "score": 61, "outOf": 100, "url": "https://www.fashionrevolution.org" }
+    },
+    "breakdown": {
+      "planet": "C+",
+      "people": "C+",
+      "animals": "C"
+    },
+    "categories": ["fast-fashion", "women", "men"],
+    "alternatives": ["patagonia", "everlane"]
+  },
+  "nike": {
+    "displayName": "Nike",
+    "sources": {
+      "goodOnYou": { "score": 3, "outOf": 5, "url": "https://goodonyou.eco/brand/nike/" },
+      "fashionTransparency": { "score": 57, "outOf": 100, "url": "https://www.fashionrevolution.org" }
+    },
+    "breakdown": {
+      "planet": "B-",
+      "people": "C+",
+      "animals": "C+"
+    },
+    "categories": ["sportswear", "shoes"],
+    "alternatives": ["patagonia"]
+  },
+  "patagonia": {
+    "displayName": "Patagonia",
+    "sources": {
+      "goodOnYou": { "score": 5, "outOf": 5, "url": "https://goodonyou.eco/brand/patagonia/" },
+      "bcorp": { "score": 151, "outOf": 200, "url": "https://www.bcorporation.net/en-us/companies/patagonia-works" }
+    },
+    "breakdown": {
+      "planet": "A",
+      "people": "A",
+      "animals": "A-"
+    },
+    "categories": ["outdoor", "sportswear"],
+    "alternatives": []
+  },
+  "everlane": {
+    "displayName": "Everlane",
+    "sources": {
+      "goodOnYou": { "score": 4, "outOf": 5, "url": "https://goodonyou.eco/brand/everlane/" }
+    },
+    "breakdown": {
+      "planet": "B+",
+      "people": "B",
+      "animals": "B-"
+    },
+    "categories": ["basics", "women", "men"],
+    "alternatives": ["patagonia", "reformation"]
+  },
+  "reformation": {
+    "displayName": "Reformation",
+    "sources": {
+      "goodOnYou": { "score": 4, "outOf": 5, "url": "https://goodonyou.eco/brand/reformation/" }
+    },
+    "breakdown": {
+      "planet": "B+",
+      "people": "B+",
+      "animals": "B"
+    },
+    "categories": ["women"],
+    "alternatives": ["patagonia", "everlane"]
+  }
+}

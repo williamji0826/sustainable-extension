@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>EthicsCheck</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="app">
+    <h1>🌍 EthicsCheck</h1>
+    <div id="current-brand" class="card">
+      <div class="card-title">Current site</div>
+      <div id="current-brand-body">Detecting brand…</div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Browse brands</div>
+      <input id="brand-search" type="text" placeholder="Search brand…" />
+      <ul id="brand-list"></ul>
+    </div>
+
+    <div class="footer">
+      <a href="#" id="methodology-link">View methodology (coming soon)</a>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

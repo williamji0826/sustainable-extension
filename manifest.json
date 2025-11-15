@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "EthicsCheck – Fashion Sustainability Ratings",
+  "version": "0.1.0",
+  "description": "Shows aggregated sustainability ratings for fashion brands while you shop.",
+  "permissions": ["activeTab", "scripting", "tabs"],
+  "host_permissions": [
+    "*://*.zara.com/*",
+    "*://*.hm.com/*",
+    "*://*.nike.com/*",
+    "*://*.patagonia.com/*",
+    "*://*.everlane.com/*",
+    "*://*.thereformation.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "EthicsCheck"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.zara.com/*",
+        "*://*.hm.com/*",
+        "*://*.nike.com/*",
+        "*://*.patagonia.com/*",
+        "*://*.everlane.com/*",
+        "*://*.thereformation.com/*"
+      ],
+      "js": ["contentScript.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["data/brands.json"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
